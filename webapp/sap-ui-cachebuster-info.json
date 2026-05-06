@@ -1,0 +1,20 @@
+{
+  "img/readme.txt": 1709304224000,
+  "manifest.json": 1709311610054,
+  "test/fakeLRep.json": 1709304224000,
+  "localService/mockserver.js": 1709304224000,
+  "Component.js": 1709304224000,
+  "manifest-bundle.zip": 1709311610105,
+  "Component-preload.js": 1709311610389,
+  "Component-dbg.js": 1709304224000,
+  "localService/mockserver-dbg.js": 1709304224000,
+  "neo-app.json": 1709311610453,
+  "di.code-validation.core_issues.json": 1709311612864,
+  "resources.json": 1709311612876,
+  "localService/ZPTP_602_ARIBA_OVP_SRV/metadata.xml": 1709304224000,
+  "localService/ZPTP_602_ARIBA_OVP_SRV/ZPTP_602_ARIBA_OVP_ANNO_MDL.xml": 1709304224000,
+  "test/testOVPwithMock.html": 1709304224000,
+  "test/testOVP.html": 1709304224000,
+  "i18n/i18n.properties": 1709304224000,
+  "ext/readme.txt": 1709304224000
+}

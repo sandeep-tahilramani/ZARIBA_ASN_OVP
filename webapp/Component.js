@@ -1,0 +1,1 @@
+sap.ui.define(["sap/ovp/app/Component"],function(n){"use strict";return n.extend("com.cho.us.ariba.asnreport.ovp.ZPTP_ARIBA_OVP.Component",{metadata:{manifest:"json"}})});

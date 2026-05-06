@@ -1,0 +1,191 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+	<edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/></edmx:Reference>
+	<edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/></edmx:Reference>
+	<edmx:Reference
+		Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/></edmx:Reference>
+	<edmx:Reference Uri="../../../sap/zptp_602_ariba_ovp_srv/$metadata"><edmx:Include Namespace="ZPTP_602_ARIBA_OVP_SRV" Alias="SAP"/></edmx:Reference>
+	<edmx:DataServices>
+		<Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="zptp_602_ariba_ovp_anno_mdl.v1">
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_AASNT5Type/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_AASNT5Type">
+				<Annotation Term="UI.Chart" Qualifier="QualChartAASNT5">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Plant"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/Bar"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>Vendor</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="Vendor"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>AribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="AribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_MONType/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_MONType">
+				<Annotation Term="UI.Chart" Qualifier="QualChartCountByMonth">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Month"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/Line"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>ASNMonth</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="ASNMonth"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>NonAribaASN</PropertyPath>
+								<PropertyPath>AribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="NonAribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis2"/></Record>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="AribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_SDType/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_SDType">
+				<Annotation Term="UI.Chart" Qualifier="QualChartCountBySD">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Plant"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/HeatMap"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>Plant</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="Plant"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>NonAribaASN</PropertyPath>
+								<PropertyPath>AribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="NonAribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis2"/></Record>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="AribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_TFType/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_TFType">
+				<Annotation Term="UI.Chart" Qualifier="QualChartCountBySD">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Plant"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/HeatMap"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>Plant</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="Plant"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>NonAribaASN</PropertyPath>
+								<PropertyPath>AribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="NonAribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis2"/></Record>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="AribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_NAASNT5Type/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_NAASNT5Type">
+				<Annotation Term="UI.Chart" Qualifier="QualChartNAASNT5">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Plant"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/Bar"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>Vendor</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="Vendor"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>NonAribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="NonAribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REPORTING_FBType">
+				<Annotation Term="UI.SelectionFields">
+					<Collection>
+						<PropertyPath>Vendor</PropertyPath>
+						<PropertyPath>POCreationDate</PropertyPath>
+						<PropertyPath>ASNMonth</PropertyPath>
+						<PropertyPath>Plant</PropertyPath>
+					</Collection>
+				</Annotation>
+			</Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_ASN_VENType/ID"><Annotation Term="Common.FieldControl" EnumMember="Common.FieldControlType/Hidden"/><Annotation Term="UI.Hidden"/></Annotations>
+			<Annotations Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_ASN_VENType">
+				<Annotation Term="UI.Chart" Qualifier="QualChartCountByVendor">
+					<Record Type="UI.ChartDefinitionType"><PropertyValue Property="Description" String="Count/Month"/><PropertyValue Property="ChartType" EnumMember="UI.ChartType/Line"/>
+						<PropertyValue Property="Dimensions">
+							<Collection>
+								<PropertyPath>Vendor</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="DimensionAttributes">
+							<Collection>
+								<Record Type="UI.ChartDimensionAttributeType"><PropertyValue Property="Dimension" PropertyPath="Vendor"/><PropertyValue Property="Role" EnumMember="UI.ChartDimensionRoleType/Category"/></Record>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="Measures">
+							<Collection>
+								<PropertyPath>NonAribaASN</PropertyPath>
+								<PropertyPath>AribaASN</PropertyPath>
+							</Collection>
+						</PropertyValue>
+						<PropertyValue Property="MeasureAttributes">
+							<Collection>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="NonAribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis2"/></Record>
+								<Record Type="UI.ChartMeasureAttributeType"><PropertyValue Property="Measure" PropertyPath="AribaASN"/><PropertyValue Property="Role" EnumMember="UI.ChartMeasureRoleType/Axis1"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+		</Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

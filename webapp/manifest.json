@@ -1,0 +1,161 @@
+{
+    "_version": "1.7.0",
+    "start_url": "start.html",
+    "sap.app": {
+        "id": "com.cho.us.ariba.asnreport.ovp.ZPTP_ARIBA_OVP",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "1.0.0"
+        },
+        "title": "{{app_title}}",
+        "description": "{{app_description}}",
+        "dataSources": {
+            "ZPTP_602_ARIBA_OVP_SRV": {
+                "uri": "/sap/opu/odata/sap/ZPTP_602_ARIBA_OVP_SRV/",
+                "type": "OData",
+                "settings": {
+                    "odataVersion": "2.0",
+                    "annotations": [
+                        "ZPTP_602_ARIBA_OVP_ANNO_MDL"
+                    ],
+                    "localUri": "localService/ZPTP_602_ARIBA_OVP_SRV/metadata.xml"
+                }
+            },
+            "ZPTP_602_ARIBA_OVP_ANNO_MDL": {
+                "uri": "/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Annotations(TechnicalName='ZPTP_602_ARIBA_OVP_ANNO_MDL',Version='0001')/$value/",
+                "type": "ODataAnnotation",
+                "settings": {
+                    "localUri": "localService/ZPTP_602_ARIBA_OVP_SRV/ZPTP_602_ARIBA_OVP_ANNO_MDL.xml"
+                }
+            }
+        },
+        "sourceTemplate": {
+            "id": "OVP.smartovptemplate",
+            "version": "1.41.1",
+            "toolsId": "d3946fd7-fe6f-430e-82f5-efc795591eae"
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "dependencies": {
+            "minUI5Version": "1.65.6",
+            "libs": {
+                "sap.ovp": {}
+            }
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "uri": "i18n/i18n.properties"
+            },
+            "@i18n": {
+                "preload": true,
+                "type": "sap.ui.model.resource.ResourceModel",
+                "uri": "i18n/i18n.properties"
+            },
+            "ZPTP_602_ARIBA_OVP_SRV": {
+                "dataSource": "ZPTP_602_ARIBA_OVP_SRV",
+                "settings": {
+                    "defaultCountMode": "Inline"
+                }
+            }
+        },
+        "extends": {
+            "extensions": {}
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        }
+    },
+    "sap.ovp": {
+        "globalFilterModel": "ZPTP_602_ARIBA_OVP_SRV",
+        "globalFilterEntityType": "ZC_R602_ARIBA_REPORTING_FBType",
+        "containerLayout": "resizable",
+        "enableLiveFilter": true,
+        "considerAnalyticalParameters": true,
+        "cards": {
+            "card01": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card01_title}}",
+                    "subTitle": "{{card01_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_ASN_SD",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartCountBySD",
+                    "navigation": "dataPointNav"
+                }
+            },
+            "card02": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card02_title}}",
+                    "subTitle": "{{card02_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_ASN_TF",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartCountByTF",
+                    "navigation": "dataPointNav"
+                }
+            },
+            "card03": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card03_title}}",
+                    "subTitle": "{{card03_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_ASN_MON",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartCountByMonth",
+                    "navigation": "dataPointNav"
+                }
+            },
+            "card04": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card04_title}}",
+                    "subTitle": "{{card04_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_REP_ASN_VEN",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartCountByVendor",
+                    "navigation": "dataPointNav"
+                }
+            },
+            "card05": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card05_title}}",
+                    "subTitle": "{{card05_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_AASNT5",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartAASNT5",
+                    "navigation": "dataPointNav"
+                }
+            },
+            "card06": {
+                "model": "ZPTP_602_ARIBA_OVP_SRV",
+                "template": "sap.ovp.cards.charts.analytical",
+                "settings": {
+                    "title": "{{card06_title}}",
+                    "subTitle": "{{card06_subTitle}}",
+                    "entitySet": "ZC_R602_ARIBA_NAASNT5",
+                    "chartAnnotationPath": "com.sap.vocabularies.UI.v1.Chart#QualChartNAASNT5",
+                    "navigation": "dataPointNav"
+                }
+            }
+        }
+    },
+    "sap.platform.abap": {
+        "uri": "/sap/bc/ui5_ui5/sap/zariba_asn_ovp/webapp",
+        "_version": "1.1.0"
+    }
+}

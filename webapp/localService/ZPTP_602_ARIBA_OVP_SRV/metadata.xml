@@ -1,0 +1,78 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:Reference xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx"
+		Uri="https://sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/></edmx:Reference>
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZPTP_602_ARIBA_OVP_SRV" xml:lang="en" sap:schema-version="1"><Annotation xmlns="http://docs.oasis-open.org/odata/ns/edm" Term="Core.SchemaVersion" String="1.0.0"/>
+			<EntityType Name="ZC_R602_ARIBA_AASNT5Type" sap:semantics="aggregate" sap:label="Ariba Reporting - OVP - Top 5 Vendors for Ariba based ASN"
+				sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="AribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_ASN_MONType" sap:semantics="aggregate" sap:label="Ariba Reporting - OVP - ASN/Month" sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="AribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Ariba ASN" sap:filterable="false"/><Property Name="NonAribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Non Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_ASN_SDType" sap:semantics="aggregate" sap:label="Ariba Reporting - OVP - ASN/SD" sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="AribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Ariba ASN" sap:filterable="false"/><Property Name="NonAribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Non Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_ASN_TFType" sap:semantics="aggregate" sap:label="Ariba Reporting - OVP - ASN/TF" sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="AribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Ariba ASN" sap:filterable="false"/><Property Name="NonAribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Non Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_NAASNT5Type" sap:semantics="aggregate" sap:label="Ariba Report - OVP - Top 5 Vend NonAribaASN"
+				sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="NonAribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Non Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_REPORTING_FBType" sap:label="Ariba Reporting - OVP - Filter Bar" sap:content-version="1">
+				<Key><PropertyRef Name="Vendor"/><PropertyRef Name="PurchaseOrder"/><PropertyRef Name="InboundDelivery"/></Key><Property Name="Vendor" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase"
+					sap:filter-restriction="multi-value" sap:label="Vendor" sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="PurchaseOrder" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="PO #"
+					sap:quickinfo="Purchasing Document Number"/><Property Name="InboundDelivery" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Delivery #"
+					sap:quickinfo="Delivery"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="PO Creation Date"
+					sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:display-format="UpperCase" sap:label="ASN Month"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:filter-restriction="multi-value" sap:label="Plant"
+					sap:value-list="standard"/><NavigationProperty Name="to_PlantF4" Relationship="ZPTP_602_ARIBA_OVP_SRV.assoc_D7BB69C5118AD34CC629FB971EA71D18"
+					FromRole="FromRole_assoc_D7BB69C5118AD34CC629FB971EA71D18" ToRole="ToRole_assoc_D7BB69C5118AD34CC629FB971EA71D18"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_REP_ASN_VENType" sap:semantics="aggregate" sap:label="Ariba Reporting - OVP - ASN/Vendor"
+				sap:content-version="1">
+				<Key><PropertyRef Name="ID"/></Key><Property Name="ID" Type="Edm.String" Nullable="false" sap:sortable="false" sap:filterable="false"/><Property Name="AribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Ariba ASN" sap:filterable="false"/><Property Name="NonAribaASN" Type="Edm.Int64" sap:aggregation-role="measure" sap:label="Non Ariba ASN" sap:filterable="false"/><Property Name="Vendor" Type="Edm.String" MaxLength="10" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Vendor"
+					sap:quickinfo="Account Number of Vendor or Creditor"/><Property Name="POCreationDate" Type="Edm.DateTime" Precision="0" sap:aggregation-role="dimension" sap:display-format="Date"
+					sap:label="Created on" sap:quickinfo="Date on which the record was created"/><Property Name="ASNMonth" Type="Edm.String" MaxLength="9" sap:aggregation-role="dimension" sap:display-format="UpperCase"/><Property Name="Plant" Type="Edm.String" MaxLength="4" sap:aggregation-role="dimension" sap:display-format="UpperCase" sap:label="Plant"/></EntityType>
+			<EntityType Name="ZC_R602_ARIBA_REP_PLANTVHType" sap:label="Ariba Reporting - OVP - VH for Plant" sap:content-version="1">
+				<Key><PropertyRef Name="Plant"/></Key><Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:text="PlantName"
+					sap:label="Plant"/><Property Name="PlantName" Type="Edm.String" MaxLength="30" sap:label="Plant Name"/></EntityType>
+			<Association Name="assoc_D7BB69C5118AD34CC629FB971EA71D18" sap:content-version="1"><End Type="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REPORTING_FBType" Multiplicity="1" Role="FromRole_assoc_D7BB69C5118AD34CC629FB971EA71D18"/><End Type="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_PLANTVHType" Multiplicity="0..1" Role="ToRole_assoc_D7BB69C5118AD34CC629FB971EA71D18"/></Association>
+			<EntityContainer Name="ZPTP_602_ARIBA_OVP_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="ZC_R602_ARIBA_AASNT5" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_AASNT5Type" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_ASN_MON" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_MONType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_ASN_SD" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_SDType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_ASN_TF" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_ASN_TFType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_NAASNT5" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_NAASNT5Type" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_REPORTING_FB" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REPORTING_FBType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_REP_ASN_VEN" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_ASN_VENType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:content-version="1"/><EntitySet Name="ZC_R602_ARIBA_REP_PLANTVH" EntityType="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_PLANTVHType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:searchable="true" sap:content-version="1"/>
+				<AssociationSet Name="assoc_D7BB69C5118AD34CC629FB971EA71D18" Association="ZPTP_602_ARIBA_OVP_SRV.assoc_D7BB69C5118AD34CC629FB971EA71D18"
+					sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"><End EntitySet="ZC_R602_ARIBA_REPORTING_FB" Role="FromRole_assoc_D7BB69C5118AD34CC629FB971EA71D18"/><End EntitySet="ZC_R602_ARIBA_REP_PLANTVH" Role="ToRole_assoc_D7BB69C5118AD34CC629FB971EA71D18"/></AssociationSet>
+			</EntityContainer>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REPORTING_FBType/Plant">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Ariba Reporting - OVP - VH for Plant"/><PropertyValue Property="CollectionPath" String="ZC_R602_ARIBA_REP_PLANTVH"/><PropertyValue Property="SearchSupported" Bool="true"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="Plant"/><PropertyValue Property="ValueListProperty" String="Plant"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="PlantName"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZPTP_602_ARIBA_OVP_SRV.ZC_R602_ARIBA_REP_PLANTVHType">
+				<Annotation Term="Common.SemanticKey">
+					<Collection>
+						<PropertyPath>Plant</PropertyPath>
+					</Collection>
+				</Annotation>
+			</Annotations><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZPTP_602_ARIBA_OVP_SRV/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZPTP_602_ARIBA_OVP_SRV/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>
